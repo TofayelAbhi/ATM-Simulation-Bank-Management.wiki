@@ -21,3 +21,17 @@
 ·         Complete Create GitHub
 
 ·         Research about at least two coding standards.
+
+·         Come up with at least one Documentation Tool (two if possible).
+
+|   |   |   |
+|---|---|---|
+|**Action**|**Allocated Team Member(s)**|**Deadline**|
+|Action-1|Tofayel|08/04/2024|
+|Action-2|Tofayel, Rifa|08/04/2024|
+|Action-3|Tofayel, Rifa|20/04/2024|
+|Action-4|Rafid, Zihad|20/04/2024|
+
+Next Meeting: Possibly within the next two weeks of this month.
+
+Note: Please make sure to complete the assigned actions before the specified deadline.
