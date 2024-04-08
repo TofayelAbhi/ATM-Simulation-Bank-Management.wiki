@@ -2,9 +2,9 @@
 
 **Attendees:** [Tofayel, Rifa, Rafid, Zihad]
 
-**Start Time:** 12:05 AM
+**Start Time:** 12: 33AM
 
-**End Time:** 12:37 AM
+**End Time:** 1:09 AM
 
 **Decisions**
 
