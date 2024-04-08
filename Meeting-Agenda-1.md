@@ -1,5 +1,5 @@
 # Meeting Agenda 1
-**Date/Location:** 07-04-2024, at 12.51 am in Discord
+**Date/Location:** 07-04-2024, at 12.51 AM in Discord
 
 **Meeting Purpose**
 
