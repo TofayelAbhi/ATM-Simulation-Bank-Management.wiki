@@ -1,8 +1,8 @@
 
-= Date/Location: 07-04-2024, Discord
-== Attendees: [Tofayel, Rifa, Rafid, Zihad]
-Start Time: 12:05 AM
-End Time: 12:37 AM
+# Date/Location: 07-04-2024, Discord
+# Attendees: [Tofayel, Rifa, Rafid, Zihad]
+# Start Time: 12:05 AM
+# End Time: 12:37 AM
 
 Decisions
 •	Core Java Swing and AWT are selected for the project.
