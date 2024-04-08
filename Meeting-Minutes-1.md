@@ -28,7 +28,7 @@
 |---|---|---|
 |**Action**|**Allocated Team Member(s)**|**Deadline**|
 |Action-1|Tofayel|08/04/2024|
-|Action-2|Tofayel, Rifa|08/04/2024|
+|Action-2|Tofayel|08/04/2024|
 |Action-3|Tofayel, Rifa|20/04/2024|
 |Action-4|Rafid, Zihad|20/04/2024|
 
