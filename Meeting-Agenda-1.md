@@ -1,40 +1,29 @@
 # Meeting Agenda 1
 **Date/Location:** 07-04-2024, at 12.51 AM in Discord
 
-**Meeting Purpose**
-
-·         Discuss project goals, decisions, and tasks for the upcoming weeks for the Bank Management System project.
-
 **Information Updates/Reminders**
 
-·         Recap of our project's timeline and key tools: Git, GitHub Wiki, Trello, and Discord.
+·         The next 6-8 weeks, we are going to work on a Bank Management System project.
+·         Recap of our project's timeline and key tools: Git, GitHub Wiki, Trello, and Discord.
 
-**Project Goals and Decisions**
+**Decisions Needed**
 
-·         Discussion on the project's main goal.
+·         Decision about the programming language that the team will use in the project.
 
-·         Decision 1: Choose the programming language (JAVA Swing & AWT) for the project.
+·         Decision about the frameworks (for implementation purposes) that the team will use in the project.
 
-**Task Assignments**
 
-·         Action Item 1: Create a Trello board for the project and determine the structure of columns. Assign someone to create and invite team members.
+**General Items**
 
-·         Action Item 2: Establish a workspace in Discord to track team time usage and communication. Decide when to create channels for different topics.
+·         Need a Trello board for the project and determine the structure of columns. Assign someone to create and invite team members.
 
-·         Action Item 3: Set up a GitHub account for the project. Assign a team member to create a repository and invite others.
+·         Need a workspace in Discord to track team time usage and communication. We need to decide when to create channels (related to topics) in the workplace and need to do all communications there.
 
-·         Action Item 4: Create GitHub Wiki pages for documenting project details.
+·         Need a GitHub account for the project. Assign a team member to create a repository and invite others.
 
-·         Action Item 5: Appoint one or two team members to define coding standards for the project.
+·         Need GitHub Wiki pages for documenting project details.
 
-·         Action Item 6: Assign one or two team members to explore documentation tools with a brief summary of their usage, advantages, and disadvantages.
+·         Allocate one or two team members to check coding standards. They should come up with at least 2 coding standards.
 
-**Next Steps**
+·         Allocate one or two team members to check documentation tools. They should come up with at least 1/2 tools (with a brief summary of the usage, advantages, and disadvantages) for source code level documentation.
 
-·         Each team member is responsible for preparing their input for the decisions and tasks assigned in this meeting.
-
-**Next Meeting**
-
-·         Set a date and time for the next meeting.
-
-·         Review progress on decisions and task assignments made during this meeting.
