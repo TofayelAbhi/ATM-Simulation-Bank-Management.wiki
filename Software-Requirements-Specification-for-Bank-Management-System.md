@@ -36,7 +36,7 @@ The purpose of the Bank Management System is to offer users a convenient digital
 
 The Bank Management System is designed to assist users in performing essential account management tasks such as logging in, creating accounts, making deposits, withdrawals, and checking account details. It aims to enhance banking operations and customer satisfaction by providing a secure and user-friendly platform for managing accounts, processing transactions, and accessing ATM services. The system will be utilized by both bank staff for maintenance purposes and customers for their banking needs.
 
-**1.3 Product Scope**
+**1.4 Product Scope**
 
 The Bank Management System encompasses functionalities related to account management, including:
 
