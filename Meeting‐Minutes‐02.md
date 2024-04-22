@@ -36,6 +36,3 @@
 |Create a Draft UI Design for “Balance Inquiry” Use Case|R|22-04-24|
 |Create a Draft UI Design for ” PIN Change” Use Case|AZ|22-04-24|
 |Create a Draft UI Design for “Exit” Use Case|AZ|22-04-24|
-
-|||||
-|---|---|---|---|
