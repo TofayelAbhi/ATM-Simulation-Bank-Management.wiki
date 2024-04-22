@@ -4,7 +4,7 @@
 **Information Updates/Reminders**
 
 ·         The next 6-8 weeks, we are going to work on a Bank Management System project.
-·         Recap of our project's timeline and key tools: Git, GitHub Wiki, Trello, and Discord.
+·          Recap of our project's timeline and key tools: Git, GitHub Wiki, Trello, and Discord.
 
 **Decisions Needed**
 
