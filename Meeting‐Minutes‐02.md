@@ -6,13 +6,13 @@
 
 **End Time:** 10.55 PM
 
-**Decisions**
+# **Decisions**
 
 ·         Java standard format for coding will be used as the Coding standard for the project. (sample format is uploaded in Discord and GitHub Wiki)
 
 ·         Documentation tool “Javadoc” is selected for the project.
 
-**Actions**
+# **Actions**
 
 ·         Complete Use case diagram.
 
