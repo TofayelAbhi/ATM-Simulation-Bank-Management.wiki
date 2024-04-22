@@ -14,5 +14,9 @@ To generate documentation using Javadoc, you simply add specially formatted comm
  
 ![clip_image002](https://github.com/TofayelAbhi/CSE327Project-Section07-Group02/assets/144462339/f577d48e-7acf-4629-a0a1-90b7150b02f7)
 
+HTML documentation:
+
+![Pasted image 20240423000122](https://github.com/TofayelAbhi/CSE327Project-Section07-Group02/assets/144462339/213b7346-0690-4509-8151-337dbc1a9493)
+
 
 
