@@ -1,6 +1,4 @@
-# Software Requirements Specification 
-# for 
-# Bank Management System
+# Software Requirements Specification for Bank Management System
 
 Prepared by 
 
