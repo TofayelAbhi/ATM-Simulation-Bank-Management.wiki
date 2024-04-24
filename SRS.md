@@ -1,18 +1,29 @@
-# **Software Requirements Specification** **for** **Bank Management System**
+**Software Requirements Specification**
+
+**for** 
+
+**Bank Management System**
+# 
+ 
 
 **Prepared by** 
 
 Tofayel Ahmed Abhi - 2112096642
+
 Rifa Nanziba Keka - 2021936642
+
 Rafid Asek - 2111419642
+
 Abu Zihad - 2031682642
 
+# 
+North South University
 
-_North South University_
-_Software Engineering (CSE 327)_ 
+Software Engineering (CSE 327) 
 
 08 April 2024
 
+# 
 **1. Introduction**
 
 **1.1 Purpose**
