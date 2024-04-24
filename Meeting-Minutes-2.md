@@ -1,3 +1,5 @@
+# Meeting Minutes 2
+
 **Date/Location:** 21-April-2024, Discord
 
 **Attendees:** [Tofayel Ahmed Abhi (TA), Rifa Nanziba Keka (RK), Rafid Asek (R) , Abu Zihad (AZ)]
@@ -6,21 +8,22 @@
 
 **End Time:** 10.55 PM
 
+
 # **Decisions**
 
-·         Java standard format for coding will be used as the Coding standard for the project. (sample format is uploaded in Discord and GitHub Wiki)
+·  Java standard format for coding will be used as the Coding standard for the project. (sample format is uploaded in Discord and GitHub Wiki)
 
-·         Documentation tool “Javadoc” is selected for the project.
+· Documentation tool “Javadoc” is selected for the project.
 
 # **Actions**
 
-·         Complete Use case diagram.
+·  Complete Use case diagram.
 
-·         Complete Extended use cases.
+·  Complete Extended use cases.
 
-·         Complete Class diagram.
+·  Complete Class diagram.
 
-·         Complete UI draft for each function.
+·  Complete UI draft for each function.
 
 |   |   |   |
 |---|---|---|
