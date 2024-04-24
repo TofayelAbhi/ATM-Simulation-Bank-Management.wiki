@@ -9,19 +9,19 @@
 
 **Decisions**
 
-•        Java Programming Language is selected for the project.
+•  Java Programming Language is selected for the project.
 
-•        Java Swing and AWT (Abstract Window Toolkit) are selected as frameworks for building GUI.
+•  Java Swing and AWT (Abstract Window Toolkit) are selected as frameworks for building GUI.
 
-•        Use IntelliJ/VS Code/Eclipse as an IDEA.
+•  Use IntelliJ/VS Code/Eclipse as an IDEA.
 
-•        For database use MySQL Workbench.
+•  For database use MySQL Workbench.
 
 **Actions**
 
-·         Research about at least two coding standards.
+•  Research about at least two coding standards.
 
-·         came up with at least one Documentation Tool (two if possible).
+•  came up with at least one Documentation Tool (two if possible).
 
 
 
