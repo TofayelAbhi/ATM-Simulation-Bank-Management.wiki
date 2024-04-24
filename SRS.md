@@ -23,195 +23,243 @@ Software Engineering (CSE 327) 
 
 08 April 2024
 
-# 
-**1. Introduction**
 
-**1.1 Purpose**
+# Revision History
 
-The purpose of the Bank Management System is to offer users a convenient digital platform for managing their bank accounts effectively. This Software Requirements Specification (SRS) document outlines the necessary requirements and specifications for developing a user-friendly and efficient Bank Management System. It serves as a roadmap for the development, testing, and deployment phases of the project.
+|   |   |   |   |
+|---|---|---|---|
+|**Revision**|**Date**|**Author(s)**|**Description**|
+|1.0|05.04.2024|Rifa Nanziba Keka||
+|2.0|06.04.2024|Tofayel Ahmed Abhi||
+|3.0|07.04.2024|Rafid Asek||
+|4.0|08.04.2024|Abu Zihad||
 
-**1.2 Intended Audience**
 
-·         Bank customers: Primary users of the system, conduct transactions.
+# Chapter 1
 
-·         Administrators: Manage and oversee system operations.
+  # Introduction
 
-·         Developers: Build, maintain, and enhance the system.
+The Bank Management System aims to provide convenient banking services to customers through automated teller machine (ATM) interfaces. Bank ATMs are now a common feature in banking, offering easy access to various financial services at any time and place. These self service machines enable users to withdraw cash, deposit cash, check balances, and conduct other transactions quickly and securely.
 
-·         Development teams: Collaborate to deploy the system.
+### 1.1  Purpose
 
-·         Quality assurance personnel: Test and ensure system quality.
+To create Bank ATM System is to offer customers access to various banking functionalities, including cash deposit, cash withdrawal, balance inquiry, and account management, through ATM terminals.
 
-·         Project managers: Coordinate project execution.
+### 1.2  Intended Audience
 
-·         System administrators: Manage system functions.
+· Developers
 
-·         End-users: Utilize the system for banking activities.
+· Testers
 
-**1.3 Intended Use**
+· Project Managers  
 
-The Bank Management System is designed to assist users in performing essential account management tasks such as logging in, creating accounts, making deposits, withdrawals, and checking account details. It aims to enhance banking operations and customer satisfaction by providing a secure and user-friendly platform for managing accounts, processing transactions, and accessing ATM services. The system will be utilized by both bank staff for maintenance purposes and customers for their banking needs.
+· Stakeholders.
 
-**1.4 Product Scope**
+### 1.3  Intended Use
 
-The Bank Management System encompasses functionalities related to account management, including:
+·  **Developers:**
 
-·         Signup: Allows users to register for a new account in the system.
+     Developers can use this SRS as a guideline for implementing the required features and functionalities of the Bank ATM System.
 
-·         Login: Enables users to access their accounts securely by providing valid credentials.
+·  **Testers:**
 
-·         Deposit: Allows users to add funds to their accounts.
+     Testers can utilize this SRS to conduct structured testing procedures to ensure that the system meets the specified requirements.
 
-·         Withdrawal: Enables users to withdraw funds from their accounts.
+·  **Project Managers:**
 
-·         Inquiry: Allows users to check their account balance and transaction history.                            
+     Project managers can use this SRS to track project progress and ensure that development activities align with the outlined requirements.
 
-The system will include features such as:
+·  **Stakeholders:**
 
-·         User Authentication: Ensures the security of user accounts by verifying their identities during login.
+     Stakeholders can refer to this SRS to understand the scope and functionality of the Bank ATM System and provide feedback during the development 
+     process.
 
-·         Account Creation and Management: Facilitates the creation of new accounts and enables users to manage their account details.
+### 1.4 Product Scope
 
-·         Transaction Processing: Handles the processing of financial transactions such as deposits, withdrawals, and transfers.
+The Bank ATM System aims to provide a comprehensive set of banking services to customers through automated teller machine (ATM) terminals. The scope of the Bank ATM System encompasses the following features and functionalities.
 
-·         ATM Functionalities: Provides features related to ATM services, including cash withdrawals, balance inquiries, and PIN changes.
+· User can withdraw cash from their accounts using the ATM interface.
 
-·         Integration with Existing Banking Systems: Ensures seamless communication and data exchange between the Bank Management System and other banking systems, enhancing efficiency and accuracy in banking operations.
+· User can deposit cash or checks into their accounts via the ATM
 
-**1.5 Risk Definitions**
+· User can check their account balances through the ATM.
 
-System Risks:
+· User can request and receive printed or electronic account statements.
 
-·         Security Breaches: Potential unauthorized access to sensitive information, compromising user data.
+· Users have the option to print receipts for transactions conducted at the ATM.
 
-·         Data Loss: Risk of accidental or intentional deletion or corruption of user data.
+· The system ensures secure authentication using unique PIN.
 
-·         System Downtime: The possibility of the system is unavailable, leading to disruption in banking services.
+· The ATM terminals are designed to comply with accessibility standards to cater to users with diverse needs.
 
-Project Risks:
+### 1.5 Risk Definition
 
-·         Technical Challenges: Difficulty in implementing complex system features, such as real-time messaging and group chat functionalities.
+The Bank ATM System is susceptible to various risks.
 
-·         Security Vulnerabilities: Exposure to potential security threats and vulnerabilities that may compromise system integrity.
+· Unstable network connections may disrupt communication between ATM terminals and the bank's servers.
 
-·         User Adoption and Engagement: Challenges in ensuring widespread adoption and active engagement among users, necessitating effective marketing and promotion strategies.
+· Transaction failures or delays may occur, leading to customer dissatisfaction and inconvenience.
 
-**2. Overall Description**
+· Potential security breaches, such as unauthorized access to customer accounts or ATM hardware tampering.
 
-**2.1 User Classes and Characteristics**
+· Compromise of customer data, financial losses, and damage to the bank's reputation.
 
-The Bank Management System will accommodate various user classes, each with distinct roles and responsibilities:
+· Malfunctions or failures of ATM hardware components, such as card readers or cash dispensers.
 
-Bank Staff:
+· Failure to comply with regulatory requirements and standards in the banking industry.
 
-·         Role: Responsible for system administration, account management, and transaction processing.
 
-·         Characteristics: Authorized personnel tasked with maintaining system integrity, managing customer accounts, and processing financial transactions.
+# Chapter 2
 
-Customers:
+# Overall Description
 
-·         Role: Engage in banking services including account management, transaction processing, and ATM services.
+We are going to build a new web-based Bank ATM System to offer convenient banking services to customers. This platform will provide easy access to various financial transactions like cash withdrawals, deposits, balance inquiries, and account statements. Our goal is to build a user-friendly system from scratch, using modern technology to enhance accessibility and efficiency in banking.
 
-·         Characteristics: End-users utilizing the system for managing their accounts, conducting transactions, and accessing ATM services provided by the bank.
+### 2.1 User Classes and Characteristics
 
-**2.2 User Needs**
+Our web-based Bank ATM System is tailored to meet the diverse needs of individuals seeking convenient banking services. With a focus on user-friendliness, our platform welcomes users from all walks of life, ensuring accessibility for everyone, especially during critical situations.
 
-The Bank Management System will address the diverse needs of bank staff and customers, including:
+·  Bank customers using the ATM for transactions.
 
-·         Efficient Account Management: Providing tools for account creation, updating, and deletion.
+·  Employees managing operations and providing support.
 
-·         Secure Transaction Processing: Enabling users to perform various transactions securely.
+·  Authorized Responsible for ATM settings and maintenance.
 
-·         Seamless ATM Services: Facilitating ATM functionalities such as deposit, withdrawal, and balance inquiry.
+### 2.2 User Needs
 
-**2.3 Operating Environment**
+The Bank ATM System caters to distinct user groups with specific requirements. Customers require access to basic banking services, including cash withdrawals, fund deposits, balance inquiries, and account statements. Bank staff need tools to monitor ATM usage, address customer queries, and troubleshoot system issues efficiently. Administrators require administrative privileges to manage ATM configurations, user accounts, transaction limits, and security settings.
 
-The Bank Management System will operate within a secure network environment, ensuring data confidentiality and integrity through access controls.
+### 2.3 Operating Environment
 
-·         Accessibility: Users can access the system through desktop computers and web browsers.
+The operating environment for the Bank ATM System is listed below.
 
-·         Compatibility: The system will be compatible with widely used browsers; however, specialized security measures will be implemented to ensure compatibility with banking standards and requirements.
+·   Operating system: Any kind of OS which supports browsing.
 
-**2.4 Constraints**
+·   Database: MySql.
 
-The development process will be guided by several constraints:
+·   Platform: Java, Java Swing and AWT Framework.
 
-·         Agreement with Regulations: The system must comply with banking regulations and security standards to ensure legality and protect user data.
 
-·         Compatibility: It should be compatible with common web browsers and mobile devices to ensure widespread accessibility.
+### 2.4 Constraints
 
-·         Integration: Compatibility with existing banking systems is necessary for seamless integration and data exchange.
+·   We have to develop the application in Java language.
 
-·         Scalability: The system architecture should support scalability to accommodate potential growth in user base and data volume while maintaining performance.
+·   The developed system must work in the customer’s operating environment, which is Windows.
 
-**2.5 Assumptions**
+·   We have to finish the project within 2 months.
 
-The development of the Bank Management Website is based on certain assumptions:
 
-·         User Familiarity: Users are assumed to have basic knowledge of banking operations and online transactions.
+### 2.5 Assumptions
 
-·         Internet Connectivity: It is assumed that users will have access to Internet connectivity for conducting online transactions.
+·   Users can read and write English.
 
-·         Follow the Security Protocols: Users are expected to follow security protocols to safeguard their accounts and personal information.
+·   Users have devices that support internet service.
 
-**3. Requirements**
+·   Users have an internet connection.
 
-**3.1 Functional Requirements**
+·   Users are familiar with web browsing and can interact with websites.
 
-User Authentication:
+·   Users understand how to operate an ATM interface.
 
-·         Users can log in using their card numbers and passwords.
+·   Users have valid account credentials provided by the bank.
 
-·         Sign-up functionality is available for new users to create accounts.
+·   The system meets accessibility standards for users with physical disabilities
 
-·         Clear button functionality allows users to clear incorrect inputs.
 
-Account Management:
+# Chapter 3
 
-·         Users can fill out a unique application form with personal details, additional details, and account details.
+# Requirements
 
-·         Account activation requires submission of the application form.
 
-ATM Services:
+### 3.1 Functional Requirements
 
-·         Users can deposit funds by entering the desired amount.
+**1.**  **As a user**
 
-·         The main screen displays options for deposit, fast cash, pin change, cash withdrawal, mini statement, balance inquiry, and exit.
+**I want to** sign-in.
 
-·         Users can verify deposit amounts before confirmation.
+**Confirmation**
 
-**3.2 Non-Functional Requirements**
+Users should be able to sign in using their Card number and PIN.
 
-Performance and Responsiveness:
+**2.**  **As a** user
 
-·         The system should respond promptly to user interactions.
+**I want to** recover the password.
 
-·         Transactions should be processed swiftly with minimal latency.
+**Confirmation**
 
-Security and Privacy:
+Provide a feature for users to recover their PIN through a secure process, such as email verification or security questions.
 
-·         User data should be encrypted and securely stored.
+**3.**   **As a** user
 
-·         Strong authentication mechanisms must be implemented.
+**I want to** inquire about my Balance.
 
-·         Privacy settings should be available to control account visibility.
+**Confirmation**
 
-Scalability and Reliability:
+Users should be able to check their account balance.
 
-·         The system should scale seamlessly to accommodate increasing user numbers and transaction volumes.
+**4.**   **As a** user
 
-·         High availability and minimal downtime are imperative.
+**I want to** deposit funds.
 
-·         Usability and User Experience:
+**Confirmation**
 
-·         The user interface should be intuitive and user-friendly.
+Allow users to deposit money into their accounts.
 
-·         Error messages should be clear and informative.
+**5.** **As a** user
 
-Compatibility:
+**I want to** Withdraw Funds.
 
-·         The system should be compatible with a range of modern browsers and devices.
+**Confirmation**
 
-Integration:
+Users should be able to withdraw money from their account, subject to available balance.
 
-·         The system should integrate smoothly with existing banking systems and databases.
+**6.**  **As a** user
+
+**I want to** View Monthly Bank Statement.
+
+**Confirmation**
+
+Users should be able to view their transaction history for a specific month.
+
+**7.**  **As a** user
+
+**I want** proper input validation and see clear error message.
+
+**Confirmation**
+
+Validate user inputs to prevent errors and malicious inputs and provide clear and informative error messages for users in case of invalid actions or system errors.
+
+### 3.2 Non-Functional Requirements
+
+**Performance Requirements:**
+
+·   Ensure response time meets user expectations.
+
+·   Design for scalability to accommodate a large number of users and transactions.
+
+**Security:**
+
+·  Utilize strong encryption algorithms for data protection.
+
+·  Enforce strict access controls to prevent unauthorized access.
+
+**Usability:**
+
+·  Design an intuitive user interface for ease of navigation.
+
+**Compatibility:**
+
+·  Support multiple platforms and web browsers.
+
+·  Ensure compatibility with MySQL database versions.
+
+
+# Appendices
+
+### Appendix A
+
+### Glossary
+
+**SRS:** A software requirements specification (SRS) is a description of a software system to be developed. The software requirements specification lays out functional and non-functional requirements, and it may include a set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
+
+**PIN:** A PIN (Personal Identification Number) is a numeric code used to authenticate and authorize access to secure systems or accounts.
