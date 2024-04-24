@@ -57,22 +57,21 @@ To create Bank ATM System is to offer customers access to various banking functi
 
 ### 1.3  Intended Use
 
-·  **Developers:**
+· **Developers:**
 
-     Developers can use this SRS as a guideline for implementing the required features and functionalities of the Bank ATM System.
+  Developers can use this SRS as a guideline for implementing the required features and functionalities of the Bank ATM System.
 
-·  **Testers:**
+· **Testers:**
 
-     Testers can utilize this SRS to conduct structured testing procedures to ensure that the system meets the specified requirements.
+  Testers can utilize this SRS to conduct structured testing procedures to ensure that the system meets the specified requirements.
 
-·  **Project Managers:**
+· **Project Managers:**
 
-     Project managers can use this SRS to track project progress and ensure that development activities align with the outlined requirements.
+  Project managers can use this SRS to track project progress and ensure that development activities align with the outlined requirements.
 
-·  **Stakeholders:**
+· **Stakeholders:**
 
-     Stakeholders can refer to this SRS to understand the scope and functionality of the Bank ATM System and provide feedback during the development 
-     process.
+  Stakeholders can refer to this SRS to understand the scope and functionality of the Bank ATM System and provide feedback during the development process.
 
 ### 1.4 Product Scope
 
