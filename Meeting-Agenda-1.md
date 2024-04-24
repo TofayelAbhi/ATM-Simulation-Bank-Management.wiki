@@ -1,14 +1,15 @@
 # Meeting Agenda 1
+
 **Date/Location:** 07-04-2024, at 12.51 AM in Discord
 
-**Information Updates/Reminders**
+# **Information Updates/Reminders**
 
 ·   The next 6-8 weeks, we are going to work on a Bank Management System project.
 
 ·   Recap of our project's timeline and key tools: Git, GitHub Wiki, Trello, and Discord.
 
 
-**Decisions Needed**
+# **Decisions Needed**
 
 ·   Decision about the programming language that the team will use in the project.
 
@@ -16,7 +17,7 @@
 
 
 
-**General Items**
+# **General Items**
 
 ·   Need a Trello board for the project and determine the structure of columns. Assign someone to create and invite team members.
 
