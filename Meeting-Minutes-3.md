@@ -23,7 +23,7 @@
 |Coding for “Fast Cash” function.|RK|22/05/24|
 |Coding for “Mini Statement” function.|R|22/05/24|
 |Coding for “Balance Inquiry” function.|R|22/05/24|
-|Coding for “PIN Change” function.|AZ|22/05/24|
+|Coding for “PIN Change” function.|TA|22/05/24|
 |Coding for “Exit” function.|AZ|22/05/24|
 
 
